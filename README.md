@@ -1,5 +1,7 @@
 # Workgraph for Rex
 
+> **This repository moved.** The code is now in the `rex` directory of [gjtorikian/workgraph](https://github.com/gjtorikian/workgraph). This repository is an archive. It gets no more changes.
+
 The native operator actions for workg. Run the terminal and daemon on the work host. Use the same Workgraph session from your Mac and iPhone. Only the host needs Pi, workg and the service profile.
 
 ## Install on the host
